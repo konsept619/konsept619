@@ -1,9 +1,9 @@
 # Hi there, I'm konsept619! 👋
 
-## 🚀 DevOps Engineer | Cloud Enthusiast | Robotics Background
+## 🚀 Platform Engineer | Cloud & Observability | Robotics Background
 I bridge the gap between low-level system control and high-level cloud infrastructure. With a background in **Automatic Control and Robotics**, I bring a unique perspective to system automation and reliability.
 
-* 🛠️ Currently working as a **DevOps in a Cloud Team**.
+* 🛠️ Currently working as a **Platform Engineer in a Cloud Team**.
 * 🎓 Pursuing an **M.Sc. in Computer Science** (B.Sc. in Automatic Control and Robotics).
 * 🐧 Linux enthusiast & automation practitioner.
 * 🛡️ Passionate about Cybersecurity and Open Source.
